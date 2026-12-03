@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => '__root__',
-        'pretty_version' => '4.14.0',
-        'version' => '4.14.0.0',
-        'reference' => '9bec05315614f162ae7919306476531d3d89a83f',
+        'pretty_version' => '4.14.1',
+        'version' => '4.14.1.0',
+        'reference' => '2f7a9960bfd4b1f89900dfed1f6ec629be59215c',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,18 +11,18 @@
     ),
     'versions' => array(
         '__root__' => array(
-            'pretty_version' => '4.14.0',
-            'version' => '4.14.0.0',
-            'reference' => '9bec05315614f162ae7919306476531d3d89a83f',
+            'pretty_version' => '4.14.1',
+            'version' => '4.14.1.0',
+            'reference' => '2f7a9960bfd4b1f89900dfed1f6ec629be59215c',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
             'dev_requirement' => false,
         ),
         'firebase/php-jwt' => array(
-            'pretty_version' => '6.x-dev',
-            'version' => '6.9999999.9999999.9999999-dev',
-            'reference' => 'd1e91ecf8c598d073d0995afa8cd5c75c6e19e66',
+            'pretty_version' => 'v7.2.2',
+            'version' => '7.2.2.0',
+            'reference' => '99efeb17d6def8c0295777f2d45b07ff4fdb4e40',
             'type' => 'library',
             'install_path' => __DIR__ . '/../firebase/php-jwt',
             'aliases' => array(),

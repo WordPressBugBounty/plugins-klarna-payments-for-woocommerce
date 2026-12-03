@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: "
 "https://wordpress.org/support/plugin/klarna-payments-for-woocommerce\n"
-"POT-Creation-Date: 2026-11-17 10:52:22+00:00\n"
+"POT-Creation-Date: 2026-12-02 11:03:26+00:00\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -166,7 +166,7 @@ msgstr ""
 
 #: classes/admin/class-kp-form-fields.php:287
 #: classes/admin/class-kp-form-fields.php:436
-#: src/ExpressCheckout/Settings.php:230 src/SignInWithKlarna/Settings.php:168
+#: src/ExpressCheckout/Settings.php:230 src/SignInWithKlarna/Settings.php:175
 #. translators: [merchant-facing].
 msgid "Documentation"
 msgstr ""
@@ -206,7 +206,7 @@ msgid "Enable Klarna in Klarna's test environment."
 msgstr ""
 
 #: classes/admin/class-kp-form-fields.php:319
-#: dependencies/krokedil/support/src/Logger.php:54
+#: vendor/dependencies/krokedil/support/src/Logger.php:54
 #. translators: [merchant-facing].
 msgid "Logging"
 msgstr ""
@@ -320,7 +320,7 @@ msgstr ""
 
 #: classes/admin/class-kp-form-fields.php:443
 #: src/ExpressCheckout/Settings.php:236 src/OnsiteMessaging/Settings.php:195
-#: src/SignInWithKlarna/Settings.php:175
+#: src/SignInWithKlarna/Settings.php:182
 #. translators: [merchant-facing].
 msgid "Enable/Disable"
 msgstr ""
@@ -428,7 +428,7 @@ msgid "Redirect"
 msgstr ""
 
 #: classes/admin/class-kp-form-fields.php:534
-#: src/ExpressCheckout/Settings.php:303 src/SignInWithKlarna/Settings.php:311
+#: src/ExpressCheckout/Settings.php:303 src/SignInWithKlarna/Settings.php:319
 #. translators: [merchant-facing].
 msgid "Preview"
 msgstr ""
@@ -463,7 +463,7 @@ msgid "Learn more about Klarna"
 msgstr ""
 
 #: classes/admin/class-kp-settings-page.php:110
-#: dependencies/krokedil/settings-page/src/Addons.php:260
+#: vendor/dependencies/krokedil/settings-page/src/Addons.php:260
 #. translators: [merchant-facing].
 msgid "Active"
 msgstr ""
@@ -510,6 +510,11 @@ msgstr ""
 #: classes/class-kp-api.php:294
 #. translators: [merchant-facing].
 msgid "Missing shared secret."
+msgstr ""
+
+#: classes/class-kp-api.php:302
+#. translators: [merchant-facing].
+msgid "Missing username."
 msgstr ""
 
 #: classes/class-kp-assets.php:283
@@ -703,143 +708,6 @@ msgstr ""
 msgid "Upsell from thankyou page"
 msgstr ""
 
-#: dependencies/krokedil/settings-page/src/Addons.php:48
-#: dependencies/krokedil/settings-page/src/Navigation.php:57
-msgid "Addons"
-msgstr ""
-
-#: dependencies/krokedil/settings-page/src/Addons.php:228
-#. translators: %s is the plugin name.
-msgid "Free"
-msgstr ""
-
-#: dependencies/krokedil/settings-page/src/Addons.php:264
-msgid "Activate"
-msgstr ""
-
-#: dependencies/krokedil/settings-page/src/Addons.php:270
-msgid "Install Now"
-msgstr ""
-
-#: dependencies/krokedil/settings-page/src/Navigation.php:52
-msgid "General"
-msgstr ""
-
-#: dependencies/krokedil/settings-page/src/Navigation.php:54
-#: dependencies/krokedil/settings-page/src/Support.php:36
-#: klarna-payments-for-woocommerce.php:455
-#. translators: [merchant-facing].
-msgid "Support"
-msgstr ""
-
-#: dependencies/krokedil/settings-page/src/SettingsPage.php:158
-#: dependencies/krokedil/settings-page/src/WcSettingsPage.php:152
-msgid "An error occurred while rendering this settings page."
-msgstr ""
-
-#: dependencies/krokedil/settings-page/src/SettingsPage.php:170
-#: dependencies/krokedil/settings-page/src/WcSettingsPage.php:170
-msgid "Additionally, an error occurred while rendering the fallback content."
-msgstr ""
-
-#: dependencies/krokedil/settings-page/src/Shipping.php:33
-msgid "Return to shipping"
-msgstr ""
-
-#: dependencies/krokedil/settings-page/src/Support.php:99
-msgid "If you still need help, please open a support ticket with Krokedil."
-msgstr ""
-
-#: dependencies/krokedil/settings-page/src/Support.php:102
-msgid "Open support ticket with Krokedil"
-msgstr ""
-
-#: dependencies/krokedil/settings-page/src/Traits/Layout.php:111
-msgid "Return to payments"
-msgstr ""
-
-#: dependencies/krokedil/settings-page/src/Traits/Sidebar.php:90
-msgid "Plugin resources"
-msgstr ""
-
-#: dependencies/krokedil/settings-page/src/Traits/Sidebar.php:114
-msgid "Additional resources"
-msgstr ""
-
-#: dependencies/krokedil/settings-page/src/Traits/Subsection.php:34
-msgid "Sections"
-msgstr ""
-
-#: dependencies/krokedil/support/src/AJAX.php:53
-msgid "Invalid order ID."
-msgstr ""
-
-#: dependencies/krokedil/support/src/AJAX.php:57
-#: dependencies/krokedil/support/src/Api/Controllers/OrderSupportController.php:47
-msgid "Order not found."
-msgstr ""
-
-#: dependencies/krokedil/support/src/Api/Controllers/OrderSupportController.php:26
-msgid "The ID of the order."
-msgstr ""
-
-#: dependencies/krokedil/support/src/Api/Controllers/OrderSupportController.php:26
-msgid "The context or slug of the log files to search for."
-msgstr ""
-
-#: dependencies/krokedil/support/src/Api/Controllers/OrderSupportController.php:26
-msgid "The metadata key to use for searching in the log."
-msgstr ""
-
-#: dependencies/krokedil/support/src/Logger.php:54
-msgid "Troubleshooting"
-msgstr ""
-
-#: dependencies/krokedil/support/src/Logger.php:54
-msgid ""
-"Logging is required for troubleshooting any issues related to the plugin. "
-"It is recommended that you always have it enabled."
-msgstr ""
-
-#: dependencies/krokedil/support/src/Logger.php:54
-msgid "Detailed logging"
-msgstr ""
-
-#: dependencies/krokedil/support/src/Logger.php:54
-msgid "Enable"
-msgstr ""
-
-#: dependencies/krokedil/support/src/Logger.php:54
-msgid ""
-"Enable detailed logging to capture extra data. Use this only when needed "
-"for debugging hard-to-replicate issues, as it generates significantly more "
-"log entries."
-msgstr ""
-
-#: dependencies/krokedil/support/src/OrderSupport.php:87
-msgid "Export order for support"
-msgstr ""
-
-#: dependencies/krokedil/support/src/Views/Admin/status-report.php:24
-msgid "Timestamp"
-msgstr ""
-
-#: dependencies/krokedil/support/src/Views/Admin/status-report.php:28
-msgid "Code"
-msgstr ""
-
-#: dependencies/krokedil/support/src/Views/Admin/status-report.php:31
-msgid "Message"
-msgstr ""
-
-#: dependencies/krokedil/support/src/Views/Admin/status-report.php:68
-msgid "No error logs"
-msgstr ""
-
-#: dependencies/krokedil/support/src/Views/Admin/status-report.php:128
-msgid "Settings could not be retrieved."
-msgstr ""
-
 #: includes/admin/views/status-report.php:28
 #. translators: [merchant-facing].
 msgid "No countries configured"
@@ -871,32 +739,39 @@ msgstr ""
 msgid "Klarna Payments API Error: %1$s %2$s"
 msgstr ""
 
-#: includes/kp-functions.php:738 klarna-payments-for-woocommerce.php:671
+#: includes/kp-functions.php:738 klarna-payments-for-woocommerce.php:673
 #. translators: [customer-facing].
 msgid "Pay with Klarna"
 msgstr ""
 
-#: klarna-payments-for-woocommerce.php:451
+#: klarna-payments-for-woocommerce.php:453
 #. translators: [merchant-facing].
 msgid "Settings"
 msgstr ""
 
-#: klarna-payments-for-woocommerce.php:453
+#: klarna-payments-for-woocommerce.php:455
 #. translators: [merchant-facing].
 msgid "Docs"
 msgstr ""
 
-#: klarna-payments-for-woocommerce.php:497
+#: klarna-payments-for-woocommerce.php:457
+#: vendor/dependencies/krokedil/settings-page/src/Navigation.php:52
+#: vendor/dependencies/krokedil/settings-page/src/Support.php:36
+#. translators: [merchant-facing].
+msgid "Support"
+msgstr ""
+
+#: klarna-payments-for-woocommerce.php:499
 #. translators: [merchant-facing].
 msgid "The WooCommerce plugin must be active for Klarna Payments to work."
 msgstr ""
 
-#: klarna-payments-for-woocommerce.php:516
+#: klarna-payments-for-woocommerce.php:518
 #. translators: [merchant-facing].
 msgid "Dismiss"
 msgstr ""
 
-#: klarna-payments-for-woocommerce.php:523
+#: klarna-payments-for-woocommerce.php:525
 #. translators: [merchant-facing]. URL to docs.
 msgid ""
 "It looks as if you don't have pretty permalinks enabled in WordPress. In "
@@ -904,15 +779,15 @@ msgid ""
 "setting needs to be enabled. <a href=\"%1$s\">Learn more</a>"
 msgstr ""
 
-#: klarna-payments-for-woocommerce.php:617
-#: klarna-payments-for-woocommerce.php:626
+#: klarna-payments-for-woocommerce.php:619
+#: klarna-payments-for-woocommerce.php:628
 msgid ""
 "Your installation of Klarna Payments is not complete. If you installed this "
 "plugin directly from Github please refer to the README.DEV.md file in the "
 "plugin."
 msgstr ""
 
-#: klarna-payments-for-woocommerce.php:661
+#: klarna-payments-for-woocommerce.php:663
 #. translators: [customer-facing].
 msgid "Pay with Klarna (free)"
 msgstr ""
@@ -950,9 +825,23 @@ msgid ""
 msgstr ""
 
 #: src/ExpressCheckout/Api/Notifications/PaymentStateExpired.php:45
-#: src/ExpressCheckout/KECOneStepIntegration.php:102
+#: src/ExpressCheckout/KECOneStepIntegration.php:169
 #. translators: [merchant-facing].
 msgid "Order cancelled due to expired payment request."
+msgstr ""
+
+#: src/ExpressCheckout/Assets.php:187
+msgid ""
+"Something went wrong with Klarna Express Checkout. Please try again or "
+"choose another payment method."
+msgstr ""
+
+#: src/ExpressCheckout/KECOneStepIntegration.php:112
+#. translators: [merchant-facing]. %1$s: Klarna fraud status. %2$s: Klarna
+#. order ID.
+msgid ""
+"Klarna returned an unknown fraud status (%1$s) for order %2$s. Verify the "
+"order in the Klarna portal before processing it."
 msgstr ""
 
 #: src/ExpressCheckout/OneStepCheckout.php:170
@@ -1010,16 +899,16 @@ msgstr ""
 
 #: src/ExpressCheckout/Settings.php:252 src/OnsiteMessaging/Settings.php:108
 #: src/OnsiteMessaging/Settings.php:147 src/OnsiteMessaging/Settings.php:235
-#: src/OnsiteMessaging/Settings.php:276 src/SignInWithKlarna/Settings.php:198
+#: src/OnsiteMessaging/Settings.php:276 src/SignInWithKlarna/Settings.php:205
 msgid "Dark"
 msgstr ""
 
 #: src/ExpressCheckout/Settings.php:253 src/OnsiteMessaging/Settings.php:234
-#: src/OnsiteMessaging/Settings.php:275 src/SignInWithKlarna/Settings.php:199
+#: src/OnsiteMessaging/Settings.php:275 src/SignInWithKlarna/Settings.php:206
 msgid "Light"
 msgstr ""
 
-#: src/ExpressCheckout/Settings.php:254 src/SignInWithKlarna/Settings.php:200
+#: src/ExpressCheckout/Settings.php:254 src/SignInWithKlarna/Settings.php:207
 msgid "Outlined"
 msgstr ""
 
@@ -1031,15 +920,15 @@ msgstr ""
 msgid "Select the shape for the Klarna Express Checkout."
 msgstr ""
 
-#: src/ExpressCheckout/Settings.php:264 src/SignInWithKlarna/Settings.php:211
+#: src/ExpressCheckout/Settings.php:264 src/SignInWithKlarna/Settings.php:218
 msgid "Rounded"
 msgstr ""
 
-#: src/ExpressCheckout/Settings.php:265 src/SignInWithKlarna/Settings.php:212
+#: src/ExpressCheckout/Settings.php:265 src/SignInWithKlarna/Settings.php:219
 msgid "Rectangular"
 msgstr ""
 
-#: src/ExpressCheckout/Settings.php:266 src/SignInWithKlarna/Settings.php:213
+#: src/ExpressCheckout/Settings.php:266 src/SignInWithKlarna/Settings.php:220
 msgid "Pill"
 msgstr ""
 
@@ -1163,7 +1052,7 @@ msgstr ""
 msgid "Order verification failed."
 msgstr ""
 
-#: src/OnsiteMessaging/KlarnaOnsiteMessaging.php:127
+#: src/OnsiteMessaging/KlarnaOnsiteMessaging.php:133
 msgid ""
 "The \"Klarna On-Site Messaging for WooCommerce\" plugin is now integrated "
 "into Klarna Payments. Please disable the plugin."
@@ -1453,21 +1342,21 @@ msgstr ""
 msgid "Advanced"
 msgstr ""
 
-#: src/OrderManagement/MetaBox.php:282
+#: src/OrderManagement/MetaBox.php:294
 msgid "Choose an action..."
 msgstr ""
 
-#: src/OrderManagement/MetaBox.php:296
+#: src/OrderManagement/MetaBox.php:298
 #. translators: [merchant-facing].
 msgid "Apply"
 msgstr ""
 
-#: src/OrderManagement/MetaBox.php:372
+#: src/OrderManagement/MetaBox.php:374
 #. translators: [merchant-facing].
 msgid "Order management"
 msgstr ""
 
-#: src/OrderManagement/MetaBox.php:374
+#: src/OrderManagement/MetaBox.php:376
 #. translators: [merchant-facing].
 msgid ""
 "Disable this to turn off the automatic synchronization with the Klarna "
@@ -1475,31 +1364,38 @@ msgid ""
 "done manually."
 msgstr ""
 
-#: src/OrderManagement/MetaBox.php:486 src/OrderManagement/MetaBox.php:501
+#: src/OrderManagement/MetaBox.php:506 src/OrderManagement/MetaBox.php:521
 #. translators: [merchant-facing].
 msgid "Capture order"
 msgstr ""
 
-#: src/OrderManagement/MetaBox.php:501
+#: src/OrderManagement/MetaBox.php:521
 msgid "Activates the order with Klarna."
 msgstr ""
 
-#: src/OrderManagement/MetaBox.php:516 src/OrderManagement/MetaBox.php:531
+#: src/OrderManagement/MetaBox.php:536 src/OrderManagement/MetaBox.php:551
 #. translators: [merchant-facing].
 msgid "Cancel order"
 msgstr ""
 
-#: src/OrderManagement/MetaBox.php:531
+#: src/OrderManagement/MetaBox.php:551
 msgid "Cancels the order with Klarna."
 msgstr ""
 
-#: src/OrderManagement/MetaBox.php:546 src/OrderManagement/MetaBox.php:561
+#: src/OrderManagement/MetaBox.php:566 src/OrderManagement/MetaBox.php:581
 #. translators: [merchant-facing].
 msgid "Get customer"
 msgstr ""
 
-#: src/OrderManagement/MetaBox.php:561
+#: src/OrderManagement/MetaBox.php:581
 msgid "Gets the customer data from Klarna and saves it to the WooCommerce order."
+msgstr ""
+
+#: src/OrderManagement/PendingOrders.php:62
+#. translators: [merchant-facing]. %s: Error message.
+msgid ""
+"Klarna sent a notification about this pending order, but the Klarna order "
+"could not be retrieved: %s"
 msgstr ""
 
 #: src/OrderManagement/Request/Post/RequestPostRefund.php:269
@@ -1584,57 +1480,81 @@ msgid ""
 "ERP system."
 msgstr ""
 
-#: src/OrderManagement.php:87
+#: src/OrderManagement.php:137
 #. translators: [merchant-facing].
-msgid "Klarna Order Management is now included in Klarna for WooCommerce."
+msgid "The Klarna Order Management plugin is no longer needed and will be retired."
 msgstr ""
 
-#: src/OrderManagement.php:89
+#: src/OrderManagement.php:140
 #. translators: [merchant-facing].
 msgid ""
-"Starting with version 4.3.0, you no longer need the separate Klarna Order "
-"Management plugin – unless you are also using the Kustom Checkout plugin "
-"(formerly Klarna Checkout)."
+"Order management is built into Klarna for WooCommerce (version 4.3.0 and "
+"later) and Kustom Checkout (version 2.19.0 and later). Your version of "
+"Kustom Checkout still relies on the separate plugin. Update Kustom "
+"Checkout, then deactivate the Klarna Order Management plugin."
 msgstr ""
 
-#: src/OrderManagement.php:94
+#: src/OrderManagement.php:143
+#. translators: [merchant-facing].
+msgid ""
+"Order management is built into Klarna for WooCommerce (version 4.3.0 and "
+"later) and Kustom Checkout (version 2.19.0 and later). Please deactivate "
+"the Klarna Order Management plugin. It will no longer be maintained."
+msgstr ""
+
+#: src/OrderManagement.php:148
 #. translators: [merchant-facing].
 msgid "Read more about this change here."
 msgstr ""
 
-#: src/OrderManagement.php:171
+#: src/OrderManagement.php:178
 #. translators: [merchant-facing].
 msgid "minus a return fee of"
 msgstr ""
 
-#: src/OrderManagement.php:173
+#: src/OrderManagement.php:180
 #. translators: [merchant-facing].
 msgid "Refund amount is less than the return fee."
 msgstr ""
 
-#: src/OrderManagement.php:328
+#: src/OrderManagement.php:270
+#. translators: [merchant-facing]. %s: Error message.
+msgid "Klarna order could not be cancelled due to an error: %s"
+msgstr ""
+
+#: src/OrderManagement.php:341
 #. translators: [merchant-facing]. 1: User name, 2: Existing token, 3: New
 #. token.
 msgid "%1$s updated the subscription recurring token from \"%2$s\" to \"%3$s\"."
 msgstr ""
 
-#: src/OrderManagement.php:391
+#: src/OrderManagement.php:384
+#. translators: [merchant-facing]. %s: Error message.
+msgid "Klarna order could not be updated due to an error: %s"
+msgstr ""
+
+#: src/OrderManagement.php:410
 #. translators: [merchant-facing]. %s: error message from Klarna.
 msgid "Could not update Klarna order lines: %s."
 msgstr ""
 
-#: src/OrderManagement.php:394
+#: src/OrderManagement.php:413
 #. translators: [merchant-facing].
 msgid "Could not update Klarna order lines. An unknown error occurred."
 msgstr ""
 
-#: src/OrderManagement.php:447
+#: src/OrderManagement.php:466
 msgid ""
 "Klarna capture request was not sent because order management is disabled "
 "for this order."
 msgstr ""
 
-#: src/OrderManagement.php:524
+#: src/OrderManagement.php:496
+#. translators: [merchant-facing]. %s: Error message.
+msgid "Klarna order could not be captured due to an error: %s"
+msgstr ""
+
+#: src/OrderManagement.php:558
 #. translators: [merchant-facing].
 msgid ""
 "Klarna could not charge the customer. Please try again later. If that still "
@@ -1642,44 +1562,74 @@ msgid ""
 "their payment method if they wish to continue."
 msgstr ""
 
-#: src/OrderManagement.php:540
+#: src/OrderManagement.php:574
 #. translators: [merchant-facing]. %s: Remaining authorized amount, formatted
 #. as a price.
 msgid "Remaining authorized amount: %s."
 msgstr ""
 
-#: src/OrderManagement.php:544
+#: src/OrderManagement.php:578
 #. translators: [merchant-facing]. %s: Error message from Klarna.
 msgid "Could not capture Klarna order. %s"
 msgstr ""
 
-#: src/OrderManagement.php:555
+#: src/OrderManagement.php:589
 msgid ""
 "Klarna capture request was not sent because order management is disabled "
 "for capture."
 msgstr ""
 
-#: src/OrderManagement.php:591 src/OrderManagement.php:611
+#: src/OrderManagement.php:614
+#. translators: [merchant-facing]. 1: Captured amount, formatted as a price. 2:
+#. Klarna capture ID.
+msgid "Klarna order captured. Captured amount: %1$s. Capture ID: %2$s."
+msgstr ""
+
+#: src/OrderManagement.php:621
+#. translators: [merchant-facing]. 1: Captured amount, formatted as a price. 2:
+#. Order total, formatted as a price. 3: Klarna capture ID.
+msgid ""
+"Klarna order captured. Captured amount: %1$s (order total: %2$s). Capture "
+"ID: %3$s."
+msgstr ""
+
+#: src/OrderManagement.php:633
+#. translators: [merchant-facing].
+msgid "The capture status of the Klarna order could not be checked."
+msgstr ""
+
+#: src/OrderManagement.php:640
+#. translators: [merchant-facing].
+msgid "The Klarna order is fully captured."
+msgstr ""
+
+#: src/OrderManagement.php:645
+#. translators: [merchant-facing]. %s: Remaining authorized amount, formatted
+#. as a price.
+msgid "The Klarna order is not fully captured. Remaining authorized amount: %s."
+msgstr ""
+
+#: src/OrderManagement.php:681 src/OrderManagement.php:701
 #. translators: [merchant-facing].
 msgid "Klarna order has not been captured and cannot be refunded."
 msgstr ""
 
-#: src/OrderManagement.php:602 src/OrderManagement.php:649
+#: src/OrderManagement.php:692 src/OrderManagement.php:739
 #. translators: [merchant-facing]. %s Klarna error message.
 msgid "Could not refund Klarna order. %s."
 msgstr ""
 
-#: src/OrderManagement.php:624
+#: src/OrderManagement.php:714
 #. translators: [merchant-facing].
 msgid "Could not retrieve the refund order."
 msgstr ""
 
-#: src/OrderManagement.php:664
+#: src/OrderManagement.php:754
 #. translators: [merchant-facing]. refund amount, refund id.
 msgid "Processing a refund of %1$s with Klarna"
 msgstr ""
 
-#: src/OrderManagement.php:674
+#: src/OrderManagement.php:764
 #. translators: [merchant-facing]. 1: original amount, 2: return fee amount.
 msgid " (original amount of %1$s - return fee of %2$s)"
 msgstr ""
@@ -1691,125 +1641,131 @@ msgid ""
 "Please check your API credentials and try again. Error: %s"
 msgstr ""
 
-#: src/SignInWithKlarna/Settings.php:163 src/SignInWithKlarna/User.php:243
+#: src/SignInWithKlarna/Settings.php:170 src/SignInWithKlarna/User.php:243
 msgid "Sign in with Klarna"
 msgstr ""
 
-#: src/SignInWithKlarna/Settings.php:164
+#: src/SignInWithKlarna/Settings.php:171
 msgid ""
 "Let customers connect their accounts with pre-set payments and preferences "
 "to shop anywhere, improve personalized shopping experiences."
 msgstr ""
 
-#: src/SignInWithKlarna/Settings.php:177
+#: src/SignInWithKlarna/Settings.php:184
 msgid "Enable Sign in with Klarna"
 msgstr ""
 
-#: src/SignInWithKlarna/Settings.php:182
+#: src/SignInWithKlarna/Settings.php:189
 msgid "Redirect URL"
 msgstr ""
 
-#: src/SignInWithKlarna/Settings.php:184
+#: src/SignInWithKlarna/Settings.php:191
 msgid ""
 "Add this URL to your list of allowed redirect URLs in the \"Sign in with "
 "Klarna\" settings on the <a href=\"https://portal.klarna.com/\">Klarna "
 "merchant portal</a>."
 msgstr ""
 
-#: src/SignInWithKlarna/Settings.php:193
+#: src/SignInWithKlarna/Settings.php:200
 msgid "Button theme"
 msgstr ""
 
-#: src/SignInWithKlarna/Settings.php:195
+#: src/SignInWithKlarna/Settings.php:202
 msgid "The button's color theme."
 msgstr ""
 
-#: src/SignInWithKlarna/Settings.php:206
+#: src/SignInWithKlarna/Settings.php:213
 msgid "Button shape"
 msgstr ""
 
-#: src/SignInWithKlarna/Settings.php:208
+#: src/SignInWithKlarna/Settings.php:215
 msgid "The button's shape."
 msgstr ""
 
-#: src/SignInWithKlarna/Settings.php:219
+#: src/SignInWithKlarna/Settings.php:226
 msgid "Badge alignment"
 msgstr ""
 
-#: src/SignInWithKlarna/Settings.php:221
+#: src/SignInWithKlarna/Settings.php:228
 msgid "Change alignment of the Klarna logo on the call to action button."
 msgstr ""
 
-#: src/SignInWithKlarna/Settings.php:224
+#: src/SignInWithKlarna/Settings.php:231
 msgid "Badge"
 msgstr ""
 
-#: src/SignInWithKlarna/Settings.php:225
+#: src/SignInWithKlarna/Settings.php:232
 msgid "Left"
 msgstr ""
 
-#: src/SignInWithKlarna/Settings.php:226
+#: src/SignInWithKlarna/Settings.php:233
 msgid "Centered"
 msgstr ""
 
-#: src/SignInWithKlarna/Settings.php:232
+#: src/SignInWithKlarna/Settings.php:239
 msgid "Cart page placement"
 msgstr ""
 
-#: src/SignInWithKlarna/Settings.php:234
+#: src/SignInWithKlarna/Settings.php:241
 msgid "Change the placement of the \"Sign in with Klarna\" button on the cart page."
 msgstr ""
 
-#: src/SignInWithKlarna/Settings.php:237
+#: src/SignInWithKlarna/Settings.php:244
 msgid "Before \"Proceed to checkout\" button"
 msgstr ""
 
-#: src/SignInWithKlarna/Settings.php:238
+#: src/SignInWithKlarna/Settings.php:245
 msgid "After \"Proceed to checkout\" button"
 msgstr ""
 
-#: src/SignInWithKlarna/Settings.php:244
+#: src/SignInWithKlarna/Settings.php:251
 msgid "Required Customer Data"
 msgstr ""
 
-#: src/SignInWithKlarna/Settings.php:246
+#: src/SignInWithKlarna/Settings.php:253
 msgid "Email Address"
 msgstr ""
 
-#: src/SignInWithKlarna/Settings.php:256
+#: src/SignInWithKlarna/Settings.php:263
 msgid "Full name"
 msgstr ""
 
-#: src/SignInWithKlarna/Settings.php:267
+#: src/SignInWithKlarna/Settings.php:274
 msgid "Phone number"
 msgstr ""
 
-#: src/SignInWithKlarna/Settings.php:278
+#: src/SignInWithKlarna/Settings.php:285
 msgid "Billing address"
 msgstr ""
 
-#: src/SignInWithKlarna/Settings.php:279
+#: src/SignInWithKlarna/Settings.php:286
 msgid ""
 "These scopes are included by default, as necessary for creating a "
 "WooCommerce customer account in your shop. Read more about available scopes "
 "with Sign in with Klarna <a "
 "href=\"https://docs.klarna.com/conversion-boosters/sign-in-with-klarna/"
 "integrate-sign-in-with-klarna/web-sdk-integration/#scopes-and-claims\""
-">here</a>. Additional scopes can be customized if applicable – more info <a "
-"href=\"https://gist.github.com/mntzrr/4bf23ca394109d40575f2abc05811ddc\""
-">here</a>."
+">here</a>. Developers can request additional scopes with the <a "
+"href=\"https://github.com/krokedil/klarna-payments-for-woocommerce/blob/"
+"master/docs/hooks.md#siwk_scope\">siwk_scope filter</a>."
 msgstr ""
 
-#: src/SignInWithKlarna/Settings.php:290
+#: src/SignInWithKlarna/Settings.php:297
 msgid "Date of birth"
 msgstr ""
 
-#: src/SignInWithKlarna/Settings.php:296
+#: src/SignInWithKlarna/Settings.php:303
 msgid "Country"
 msgstr ""
 
-#: src/SignInWithKlarna/Settings.php:303
+#: src/SignInWithKlarna/Settings.php:310
 msgid "Language Preference"
+msgstr ""
+
+#: src/SignInWithKlarna/Settings.php:311
+msgid ""
+"Each of these must also be enabled for your client in the Klarna Merchant "
+"Portal. Otherwise Klarna stops the sign-in with an \"invalid_scope\" error."
 msgstr ""
 
 #: src/SignInWithKlarna/User.php:170
@@ -1819,6 +1775,136 @@ msgstr ""
 
 #: templates/kec-one-step-wait.php:16
 msgid "Please wait while we confirm your payment with Klarna."
+msgstr ""
+
+#: vendor/dependencies/krokedil/settings-page/src/Addons.php:48
+#: vendor/dependencies/krokedil/settings-page/src/Navigation.php:55
+msgid "Addons"
+msgstr ""
+
+#: vendor/dependencies/krokedil/settings-page/src/Addons.php:228
+#. translators: %s is the plugin name.
+msgid "Free"
+msgstr ""
+
+#: vendor/dependencies/krokedil/settings-page/src/Addons.php:264
+msgid "Activate"
+msgstr ""
+
+#: vendor/dependencies/krokedil/settings-page/src/Addons.php:270
+msgid "Install Now"
+msgstr ""
+
+#: vendor/dependencies/krokedil/settings-page/src/Navigation.php:50
+msgid "General"
+msgstr ""
+
+#: vendor/dependencies/krokedil/settings-page/src/SettingsPage.php:158
+#: vendor/dependencies/krokedil/settings-page/src/WcSettingsPage.php:152
+msgid "An error occurred while rendering this settings page."
+msgstr ""
+
+#: vendor/dependencies/krokedil/settings-page/src/SettingsPage.php:170
+#: vendor/dependencies/krokedil/settings-page/src/WcSettingsPage.php:170
+msgid "Additionally, an error occurred while rendering the fallback content."
+msgstr ""
+
+#: vendor/dependencies/krokedil/settings-page/src/Shipping.php:33
+msgid "Return to shipping"
+msgstr ""
+
+#: vendor/dependencies/krokedil/settings-page/src/Support.php:99
+msgid "If you still need help, please open a support ticket with Krokedil."
+msgstr ""
+
+#: vendor/dependencies/krokedil/settings-page/src/Support.php:102
+msgid "Open support ticket with Krokedil"
+msgstr ""
+
+#: vendor/dependencies/krokedil/settings-page/src/Traits/Layout.php:111
+msgid "Return to payments"
+msgstr ""
+
+#: vendor/dependencies/krokedil/settings-page/src/Traits/Sidebar.php:90
+msgid "Plugin resources"
+msgstr ""
+
+#: vendor/dependencies/krokedil/settings-page/src/Traits/Sidebar.php:114
+msgid "Additional resources"
+msgstr ""
+
+#: vendor/dependencies/krokedil/settings-page/src/Traits/Subsection.php:34
+msgid "Sections"
+msgstr ""
+
+#: vendor/dependencies/krokedil/support/src/AJAX.php:53
+msgid "Invalid order ID."
+msgstr ""
+
+#: vendor/dependencies/krokedil/support/src/AJAX.php:57
+#: vendor/dependencies/krokedil/support/src/Api/Controllers/OrderSupportController.php:47
+msgid "Order not found."
+msgstr ""
+
+#: vendor/dependencies/krokedil/support/src/Api/Controllers/OrderSupportController.php:26
+msgid "The ID of the order."
+msgstr ""
+
+#: vendor/dependencies/krokedil/support/src/Api/Controllers/OrderSupportController.php:26
+msgid "The context or slug of the log files to search for."
+msgstr ""
+
+#: vendor/dependencies/krokedil/support/src/Api/Controllers/OrderSupportController.php:26
+msgid "The metadata key to use for searching in the log."
+msgstr ""
+
+#: vendor/dependencies/krokedil/support/src/Logger.php:54
+msgid "Troubleshooting"
+msgstr ""
+
+#: vendor/dependencies/krokedil/support/src/Logger.php:54
+msgid ""
+"Logging is required for troubleshooting any issues related to the plugin. "
+"It is recommended that you always have it enabled."
+msgstr ""
+
+#: vendor/dependencies/krokedil/support/src/Logger.php:54
+msgid "Detailed logging"
+msgstr ""
+
+#: vendor/dependencies/krokedil/support/src/Logger.php:54
+msgid "Enable"
+msgstr ""
+
+#: vendor/dependencies/krokedil/support/src/Logger.php:54
+msgid ""
+"Enable detailed logging to capture extra data. Use this only when needed "
+"for debugging hard-to-replicate issues, as it generates significantly more "
+"log entries."
+msgstr ""
+
+#: vendor/dependencies/krokedil/support/src/OrderSupport.php:87
+msgid "Export order for support"
+msgstr ""
+
+#: vendor/dependencies/krokedil/support/src/Views/Admin/status-report.php:24
+msgid "Timestamp"
+msgstr ""
+
+#: vendor/dependencies/krokedil/support/src/Views/Admin/status-report.php:28
+msgid "Code"
+msgstr ""
+
+#: vendor/dependencies/krokedil/support/src/Views/Admin/status-report.php:31
+msgid "Message"
+msgstr ""
+
+#: vendor/dependencies/krokedil/support/src/Views/Admin/status-report.php:68
+msgid "No error logs"
+msgstr ""
+
+#: vendor/dependencies/krokedil/support/src/Views/Admin/status-report.php:128
+msgid "Settings could not be retrieved."
 msgstr ""
 
 #: classes/class-kp-settings-saved.php:102
